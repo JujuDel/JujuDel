@@ -1,9 +1,12 @@
 <h1 align="left" id="title">👋 Hello there! I'm Julien DELCLOS</h1>
 
-<h3 align="left">Senior Computer Vision Engineer &amp; tech lead &mdash; real-time perception on NVIDIA edge (C++ · CUDA · TensorRT), 3D vision. French (EU citizen), based in Stockholm 🇸🇪 (from Dec 2026)</h3>
+<h3 align="left">Senior Computer Vision Engineer &amp; tech lead &mdash; real-time perception on NVIDIA edge (C++ · CUDA · TensorRT), 3D vision. French (EU citizen), based in Stockholm 🇸🇪</h3>
 
 <h2 align="left" id="work">🧭 Selected work</h2>
 
+- **[jetson-multistream-capacity]** &mdash; what one real-time detection stream costs on a Jetson Orin Nano Super.
+  RF-DETR Nano with TensorRT, from decoded frame to detections: 21.7&nbsp;ms in FP32, **11.8&nbsp;ms in FP16**,
+  plus why INT8 did not pay off.
 - **[panoptic-prelabel]** &mdash; semi-automatic panoptic annotation (Mask R-CNN + MobileSAM, CVAT,
   deterministic COCO-panoptic resolve). On a T4, Mask R-CNN runs in 107&nbsp;ms with CUDA and
   **46&nbsp;ms with TensorRT FP16**. Its masks drive the carousel on [juliendelclos.com][my portfolio website] ([site code][portfolio-code]).
@@ -204,5 +207,6 @@ The full story, with pictures: **[juliendelclos.com][my portfolio website]**.
 [portfolio-code]: https://github.com/JujuDel/JujuDel.github.io "Source code of juliendelclos.com"
 [zed-sdk]: https://github.com/stereolabs/zed-sdk "ZED SDK samples and releases"
 [zed-python-api]: https://github.com/stereolabs/zed-python-api "ZED SDK Python API"
+[jetson-multistream-capacity]: https://github.com/JujuDel/jetson-multistream-capacity "RF-DETR Nano on a Jetson Orin Nano Super: latency, energy and accuracy of one stream in FP32, FP16 and INT8"
 [panoptic-prelabel]: https://github.com/JujuDel/panoptic-prelabel "Semi-automatic panoptic annotation: Mask R-CNN + MobileSAM, CVAT correction, COCO-panoptic resolve"
 
