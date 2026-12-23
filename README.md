@@ -4,9 +4,9 @@
 
 <h2 align="left" id="work">🧭 Selected work</h2>
 
-- **[jetson-multistream-capacity]** &mdash; what one real-time detection stream costs on a Jetson Orin Nano Super.
-  RF-DETR Nano with TensorRT, from decoded frame to detections: 21.7&nbsp;ms in FP32, **11.8&nbsp;ms in FP16**,
-  plus why INT8 did not pay off.
+- **[jetson-multistream-capacity]** &mdash; how many real-time detection streams a Jetson Orin Nano Super can serve:
+  **8 simulated 1080p cameras at 15&nbsp;fps**, held for 10 minutes with a p99 latency of 65&nbsp;ms, up from 5 with a
+  serial pipeline. RF-DETR Nano, TensorRT FP16.
 - **[panoptic-prelabel]** &mdash; semi-automatic panoptic annotation (Mask R-CNN + MobileSAM, CVAT,
   deterministic COCO-panoptic resolve). On a T4, Mask R-CNN runs in 107&nbsp;ms with CUDA and
   **46&nbsp;ms with TensorRT FP16**. Its masks drive the carousel on [juliendelclos.com][my portfolio website] ([site code][portfolio-code]).
@@ -207,6 +207,6 @@ The full story, with pictures: **[juliendelclos.com][my portfolio website]**.
 [portfolio-code]: https://github.com/JujuDel/JujuDel.github.io "Source code of juliendelclos.com"
 [zed-sdk]: https://github.com/stereolabs/zed-sdk "ZED SDK samples and releases"
 [zed-python-api]: https://github.com/stereolabs/zed-python-api "ZED SDK Python API"
-[jetson-multistream-capacity]: https://github.com/JujuDel/jetson-multistream-capacity "RF-DETR Nano on a Jetson Orin Nano Super: latency, energy and accuracy of one stream in FP32, FP16 and INT8"
+[jetson-multistream-capacity]: https://github.com/JujuDel/jetson-multistream-capacity "RF-DETR Nano on a Jetson Orin Nano Super: how many 1080p streams at 15 fps, latency, energy and accuracy"
 [panoptic-prelabel]: https://github.com/JujuDel/panoptic-prelabel "Semi-automatic panoptic annotation: Mask R-CNN + MobileSAM, CVAT correction, COCO-panoptic resolve"
 
